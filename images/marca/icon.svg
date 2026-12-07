@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Kiosko Roxanita</title>
+  <defs>
+    <linearGradient id="sunset" x1=".12" y1=".1" x2=".88" y2=".95"><stop stop-color="#ffbd2e"/><stop offset="1" stop-color="#ff8a24"/></linearGradient>
+    <linearGradient id="ice" x1=".15" y1=".1" x2=".85" y2=".95"><stop stop-color="#f5424f"/><stop offset=".55" stop-color="#ff7041"/><stop offset="1" stop-color="#ffb72c"/></linearGradient>
+    <clipPath id="cup-shape"><path d="M35 69h58l-8 43q-21 9-42 0z"/></clipPath>
+  </defs>
+  <rect x="3" y="3" width="122" height="122" rx="39" fill="#fff0c2"/>
+  <circle cx="64" cy="64" r="45" fill="url(#sunset)"/>
+  <path d="m78 41 11-22" fill="none" stroke="#19aebb" stroke-width="7" stroke-linecap="round"/>
+  <path d="M34 70 44 52l7 3 6-17 10 6 8-12 10 15 8-2 7 25z" fill="url(#ice)" stroke="#43263b" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M35 69h58l-8 43q-21 9-42 0z" fill="#fffdf8" stroke="#43263b" stroke-width="3.5" stroke-linejoin="round"/>
+  <g clip-path="url(#cup-shape)">
+    <path d="M31 77h67v13H31z" fill="#f44352"/>
+    <path d="M31 90h67v12H31z" fill="#ff9b26"/>
+    <path d="M31 102h67v16H31z" fill="#24b7bd"/>
+    <path d="M65 78v30" stroke="#fff" stroke-opacity=".8" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <path d="M31 69h66" stroke="#43263b" stroke-width="4" stroke-linecap="round"/>
+  <path d="m23 46 2.4 5.6L31 54l-5.6 2.4L23 62l-2.4-5.6L15 54l5.6-2.4z" fill="#fffdf8"/>
+  <circle cx="102" cy="52" r="3.5" fill="#fffdf8"/>
+</svg>
