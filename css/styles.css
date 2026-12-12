@@ -146,3 +146,23 @@ footer.footer.roxanita-footer{padding:36px 0 105px}
 /* Icono de gaseosa dibujado (reemplaza la foto recortada) */
 .quick-svg{background:#fff;overflow:hidden}
 .quick-svg svg{display:block;width:28px;height:56px;flex:none}
+/* Subir el contenido principal: encabezado más compacto y portada más alta */
+.topbar{height:92px}
+.brand-logo{height:80px}
+.hero{padding:10px 0 56px;align-items:start;gap:36px}
+.hero h1{font-size:clamp(2.3rem,3.7vw,3.5rem);line-height:1.04;margin:14px 0}
+.hero-copy{font-size:1.02rem;line-height:1.55}
+.hero-actions{margin-top:20px}
+.hero-photo{width:min(100%,400px)}
+
+@media(max-width:620px){
+  .topbar{height:64px}
+  .brand-logo{height:52px;max-width:calc(100vw - 150px)}
+  .hero{padding:6px 0 28px;gap:18px}
+  .hero-photo{grid-row:auto;width:min(100%,340px);justify-self:center}
+  .hero h1{font-size:clamp(2rem,8.6vw,2.6rem);margin:12px 0}
+  .hero-copy{font-size:.95rem;line-height:1.5}
+  .hero-actions{margin-top:16px}
+  .eyebrow{font-size:.7rem;letter-spacing:.08em}
+  .whatsapp-float{width:min(165px,46vw)}
+}
