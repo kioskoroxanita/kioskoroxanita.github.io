@@ -139,3 +139,12 @@ footer.footer.roxanita-footer{padding:36px 0 105px}
   .whatsapp-float{transform:scale(0.85);transform-origin:bottom right}
   footer.footer.roxanita-footer{padding-bottom:110px}
 }
+
+/* Iconos de sabores */
+.flavor-icon{width:28px;height:28px;flex:none;display:block}
+
+/* Miniaturas destacadas: la imagen siempre se ajusta completa dentro del marco */
+.quick-img{position:relative}
+.quick-img img,
+.quick-img:not(.quick-brand-logo) img{position:absolute!important;inset:6px;width:calc(100% - 12px)!important;height:calc(100% - 12px)!important;max-width:none!important;max-height:none!important;object-fit:contain!important;object-position:center!important;transform:none!important}
+.quick-brand-logo img{inset:2px;width:calc(100% - 4px)!important;height:calc(100% - 4px)!important}
