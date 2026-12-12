@@ -117,11 +117,11 @@ html,body{overflow-x:hidden}.card{min-width:0}.card-photo img{transform:none}
 .brand-logo{width:auto;height:108px;max-width:100%;object-fit:contain}
 @media(max-width:620px){.topbar{height:84px}.brand-logo{height:72px;width:auto;max-width:calc(100vw - 165px)}}
 
-/* Enlace para saltar al contenido */
-.skip-link{position:absolute;left:-9999px;top:0;z-index:9999;background:#1f1b18;color:#fff;padding:10px 16px;font-weight:600;text-decoration:none;border-radius:0 0 6px 0}
-.skip-link:focus{left:12px;top:12px}
+/* Enlace para saltar al contenido (oculto salvo al enfocar con teclado) */
+.skip-link{position:fixed;left:12px;top:12px;z-index:9999;background:#1f1b18;color:#fff;padding:10px 16px;font-weight:600;text-decoration:none;border-radius:8px;opacity:0;pointer-events:none;transform:translateY(-24px);transition:.15s}
+.skip-link:focus{opacity:1;pointer-events:auto;transform:translateY(0)}
 
-/* Estilos del footer y responsive agregados para el index actualizado */
+/* Footer y elementos agregados */
 footer.footer.roxanita-footer{padding:36px 0 105px}
 .roxanita-footer-main{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:24px}
 .roxanita-footer-info{max-width:620px;line-height:1.6}
@@ -133,6 +133,7 @@ footer.footer.roxanita-footer{padding:36px 0 105px}
 .roxanita-footer-bottom{margin-top:24px;padding-top:16px;border-top:1px solid rgba(255,255,255,0.14);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;font-size:0.85rem;opacity:0.9}
 .roxanita-footer-legal,.roxanita-footer-credit{margin:0}
 .roxanita-credit-link{color:#ffd166;text-decoration:underline;font-weight:600}
+
 @media(max-width:600px){
   .sales-ribbon{font-size:0.9rem;line-height:1.45;padding:12px 14px}
   .whatsapp-float{transform:scale(0.85);transform-origin:bottom right}
